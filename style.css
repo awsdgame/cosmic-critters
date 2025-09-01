@@ -1,0 +1,12 @@
+ body {
+      margin: 0;
+      overflow: hidden;
+      background: black;
+      color: white;
+      font-family: sans-serif;
+    }
+    canvas {
+      display: block;
+      margin: auto;
+      background: radial-gradient(circle at center, #111 0%, #000 100%);
+    }
